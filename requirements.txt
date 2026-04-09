@@ -1,0 +1,16 @@
+# ── Core ─────────────────────────────────────────────────────────────────────
+deep-translator>=1.11.0
+
+# ── macOS only ────────────────────────────────────────────────────────────────
+# These packages install cleanly on macOS and are simply ignored on Windows.
+# pip will skip them silently on unsupported platforms.
+pyobjc-framework-ApplicationServices>=9.0; sys_platform == "darwin"
+pyobjc-framework-Quartz>=9.0;             sys_platform == "darwin"
+pyobjc-framework-Cocoa>=9.0;              sys_platform == "darwin"
+
+# ── Windows only ─────────────────────────────────────────────────────────────
+keyboard>=0.13.5;   sys_platform == "win32"
+pyperclip>=1.8.2;   sys_platform == "win32"
+
+# ── Dev / Test ────────────────────────────────────────────────────────────────
+pytest>=7.0.0
